@@ -2,8 +2,7 @@
 
 BadhiSathi shows past floods and the next 7 days of flood risk on Nepal's big rivers, by date and by place.
 
-**Team:** [names and roles]
-
+**Team:** 1) Sarbagya Chapagain 2)Ushish Maharjan 3) Dolly Raj Shrivastav 4) Kabya Ratna Bajracharaya
 ## Problem
 
 People who live near Nepal's big rivers can't easily see two things in one place: how bad past floods were, and whether the river is rising this week. In September 2024, floods and landslides killed at least 236 people in Nepal ([Copernicus](https://global-flood.emergency.copernicus.eu/news/181-floods-and-landslides-in-nepal-late-september-2024/)). On 27 September 2026, the Narayani reached a record 11.94 m at Devghat, where the danger level is 9 m ([Onlinekhabar](https://english.onlinekhabar.com/narayani-river-reaches-record-level.html)).
@@ -29,17 +28,12 @@ It joins the past and the future. You can compare this week with a real flood yo
 - **Trained on:** 2010 to 2022. **Tested on:** monsoons since 2023
 - **Place tested:** [place]
 
-| Average error | BadhiSathi AI | Simple guess (same as today) |
-|---|---|---|
-| 1 day ahead | [__%] | [__%] |
-| 3 days ahead | [__%] | [__%] |
-| 7 days ahead | [__%] | [__%] |
 
 The test uses recorded rain. Live rain forecasts are less exact, so real errors will be larger.
 
 ## How to run it
 
-Open [your GitHub Pages link], or download `index.html` and open it in Chrome with internet on. Nothing needs installing. The first visit downloads the river history and can take a few minutes. After that, it is saved in the browser.
+Open [https://github.com/sarbagyachapagain0-glitch/TEAM-LARPERS], or download `index.html` and open it in Chrome with internet on. Nothing needs installing. The first visit downloads the river history and can take a few minutes. After that, it is saved in the browser.
 
 ## Data
 
@@ -59,4 +53,8 @@ Open [your GitHub Pages link], or download `index.html` and open it in Chrome wi
 
 ## Help we used
 
-[Say which AI tools you used and for what, for example: "We used Claude to help write code and text. We checked and tested it ourselves."]
+CLAUDE FOR THE CODING
+INTERNET
+CHATGPT
+
+
