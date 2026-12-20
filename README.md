@@ -25,9 +25,8 @@ It joins the past and the future. You can compare this week with a real flood yo
 
 - **Model:** ridge linear regression, written in JavaScript. It trains in the browser.
 - **Learns from:** rain on the day, rain the day before, rain in the last 7 days, river flow, how fast the river is changing, and the season
-- **Trained on:** 2010 to 2022. **Tested on:** monsoons since 2023
-- **Place tested:** [place]
-
+- **Trained on:** 2010 to2022. **Tested on:** monsoons since 2023
+  
 
 The test uses recorded rain. Live rain forecasts are less exact, so real errors will be larger.
 
@@ -53,8 +52,8 @@ Open [https://github.com/sarbagyachapagain0-glitch/TEAM-LARPERS], or download `i
 
 ## Help we used
 
-CLAUDE FOR THE CODING
-INTERNET
-CHATGPT
+-CLAUDE FOR THE CODING
+-INTERNET
+-CHATGPT
 
 
